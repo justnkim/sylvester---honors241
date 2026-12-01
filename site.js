@@ -127,7 +127,7 @@ const SITE = {
   document.body.append(topBtn);
 
   // Estimated reading time on each build
-  document.querySelectorAll("article.build, section#intro").forEach((el) => {
+  document.querySelectorAll("article.build:not(.pending), section#intro").forEach((el) => {
     const words = el.textContent.trim().split(/\s+/).length;
     const label = el.querySelector(".build-label");
     if (label) label.insertAdjacentHTML("beforeend", ` · ${Math.max(1, Math.round(words / 230))} min read`);

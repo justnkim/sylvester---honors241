@@ -494,3 +494,4 @@ figure .illustration + figcaption { font-family: var(--serif); font-size: 1.05re
 .image-note { margin: 2.5rem auto 0; max-width: 38rem; padding: 1.25rem 1.5rem; border-top: 1px solid var(--brass); border-bottom: 1px solid var(--brass); text-align: center; }
 .image-note .mono { color: var(--rust); }
 .image-note p { font-size: 1.05rem; font-style: italic; color: var(--ink-soft); margin: .5rem 0 0; }
+.placeholder-text { border: 1px dashed var(--brass); padding: 1rem 1.25rem; color: var(--ink-soft); font-style: italic; font-size: 1.05rem; background: var(--paper); }

@@ -15,7 +15,8 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; } /* keeps headings clear of the sticky header */
+html, body { overflow-x: clip; } /* hidden glossary pop-ups must not widen the page on phones */
 body {
   margin: 0;
   background: var(--parchment);
